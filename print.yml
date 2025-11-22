@@ -1,0 +1,16 @@
+name: Print message
+
+on:
+  push:
+
+jobs:
+    say-hello:
+      
+        runs-on: ubuntu-latest
+
+        steps:
+        
+          - name: Print a message
+            
+            run: echo "Hello , again in Github with CI/CD"# github_workflow_ex
+
